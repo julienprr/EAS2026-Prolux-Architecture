@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Contract signed"
+    id="id-43cf993168094ba4a340deb67dcec85f">
+  <source
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-3f4fd357d225467084829bbbc1d9001c.xml#id-3f4fd357d225467084829bbbc1d9001c"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-97b02f8a8189479886f27933e4556f39.xml#id-97b02f8a8189479886f27933e4556f39"/>
+</archimate:TriggeringRelationship>

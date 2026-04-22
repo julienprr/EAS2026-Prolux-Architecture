@@ -1,0 +1,12 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name=" R-13 - Cost Center Data"
+    id="id-e7f39f1b96904756b59f97510d02f22f">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b7e49b5f4e354deda75057fb0f0cda19.xml#id-b7e49b5f4e354deda75057fb0f0cda19"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-624f7908d005433fb7f9905bedf47f75.xml#id-624f7908d005433fb7f9905bedf47f75"/>
+</archimate:ServingRelationship>

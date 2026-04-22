@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="RFQ received"
+    id="id-95106cc404234af28dda86af36930ac8">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-ab6cc6cfa544422e84e2dff5d9827e0a.xml#id-ab6cc6cfa544422e84e2dff5d9827e0a"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-158b7ca7758c47a59166867e052e9e5a.xml#id-158b7ca7758c47a59166867e052e9e5a"/>
+</archimate:TriggeringRelationship>

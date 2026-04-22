@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name=" R-19 - Sales Data`"
+    id="id-4c50eeabde7144a7bffc5bba8af2f31f">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b4bddecffb994f21bdf500ea7ebed724.xml#id-b4bddecffb994f21bdf500ea7ebed724"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-f0b0e1adc32c41d6b7a870679e806ffc.xml#id-f0b0e1adc32c41d6b7a870679e806ffc"/>
+</archimate:FlowRelationship>

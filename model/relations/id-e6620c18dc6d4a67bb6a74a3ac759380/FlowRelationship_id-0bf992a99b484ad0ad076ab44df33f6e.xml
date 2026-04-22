@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name=" R-14 - expense Report"
+    id="id-0bf992a99b484ad0ad076ab44df33f6e">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-624f7908d005433fb7f9905bedf47f75.xml#id-624f7908d005433fb7f9905bedf47f75"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1f87645ce80e4417848431a9f2c96fcc.xml#id-1f87645ce80e4417848431a9f2c96fcc"/>
+</archimate:FlowRelationship>

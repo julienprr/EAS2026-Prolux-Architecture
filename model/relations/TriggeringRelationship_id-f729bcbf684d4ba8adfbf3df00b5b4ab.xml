@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Forecast and financial data"
+    id="id-f729bcbf684d4ba8adfbf3df00b5b4ab">
+  <source
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-5b998a4fca14431daecbd0a9a4054ac1.xml#id-5b998a4fca14431daecbd0a9a4054ac1"/>
+  <target
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-3f731d33897145cf9006ca383e7c05d7.xml#id-3f731d33897145cf9006ca383e7c05d7"/>
+</archimate:TriggeringRelationship>

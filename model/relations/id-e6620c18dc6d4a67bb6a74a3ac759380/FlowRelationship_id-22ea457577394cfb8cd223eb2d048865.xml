@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="R-02 - Contract Document"
+    id="id-22ea457577394cfb8cd223eb2d048865">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-c9b2e820ff974efeaa13a8f124846bbf.xml#id-c9b2e820ff974efeaa13a8f124846bbf"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-51a5529ccd8d473a9db36d22abb09bba.xml#id-51a5529ccd8d473a9db36d22abb09bba"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="R-07 - Purchase Order "
+    id="id-532730b1825a4f54b70afa576612a6ba">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-7927155cbb0b45c48e65fa681d3ccb22.xml#id-7927155cbb0b45c48e65fa681d3ccb22"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b7e49b5f4e354deda75057fb0f0cda19.xml#id-b7e49b5f4e354deda75057fb0f0cda19"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="R-06 - Advance Shipping Notice"
+    id="id-df68c0bba1bc4ac4b016534578474d14">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-7927155cbb0b45c48e65fa681d3ccb22.xml#id-7927155cbb0b45c48e65fa681d3ccb22"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-ea2b397ea9ca433aa0628efe8f1c3981.xml#id-ea2b397ea9ca433aa0628efe8f1c3981"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="R-12 - Financial Data"
+    id="id-48b534d3f3cc425aa939320a29df601e">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b7e49b5f4e354deda75057fb0f0cda19.xml#id-b7e49b5f4e354deda75057fb0f0cda19"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b4bddecffb994f21bdf500ea7ebed724.xml#id-b4bddecffb994f21bdf500ea7ebed724"/>
+</archimate:FlowRelationship>

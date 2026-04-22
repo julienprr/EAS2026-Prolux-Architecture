@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Purchase Order issued"
+    id="id-db71375f1ca04c4a82628c48841d51d4">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-ab6cc6cfa544422e84e2dff5d9827e0a.xml#id-ab6cc6cfa544422e84e2dff5d9827e0a"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-97b02f8a8189479886f27933e4556f39.xml#id-97b02f8a8189479886f27933e4556f39"/>
+</archimate:TriggeringRelationship>

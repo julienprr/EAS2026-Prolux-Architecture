@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="R-01 - RFQ Document"
+    id="id-2162e022f239436a99b1c9a38df95122">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-6977f148dc564b22b31184364f74181b.xml#id-6977f148dc564b22b31184364f74181b"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-51a5529ccd8d473a9db36d22abb09bba.xml#id-51a5529ccd8d473a9db36d22abb09bba"/>
+</archimate:FlowRelationship>

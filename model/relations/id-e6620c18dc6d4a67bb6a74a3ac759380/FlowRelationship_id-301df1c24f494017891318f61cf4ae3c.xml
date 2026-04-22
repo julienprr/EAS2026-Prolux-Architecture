@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name=" R-17 - Demand Forecast"
+    id="id-301df1c24f494017891318f61cf4ae3c">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-51a5529ccd8d473a9db36d22abb09bba.xml#id-51a5529ccd8d473a9db36d22abb09bba"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d92a8c64013040ea8000035ddb28088e.xml#id-d92a8c64013040ea8000035ddb28088e"/>
+</archimate:FlowRelationship>

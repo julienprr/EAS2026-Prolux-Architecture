@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name=" R-16 - Sales Order"
+    id="id-71b5cf79bf804966b39a5f8e08cec1d4">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-b7e49b5f4e354deda75057fb0f0cda19.xml#id-b7e49b5f4e354deda75057fb0f0cda19"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1f87645ce80e4417848431a9f2c96fcc.xml#id-1f87645ce80e4417848431a9f2c96fcc"/>
+</archimate:FlowRelationship>
